@@ -31,6 +31,8 @@ file is reported as `still has errors`.
 
 - Python 3.9 or newer – https://www.python.org/downloads/ (on Windows tick *Add python.exe to PATH*).
 - `numpy` (and for the windows method the `winrt-*` packages) are installed automatically on the first run.
+- No Python on the host? DocBig made a Docker image that runs the numpy method on Linux (x86/arm64) and macOS:
+  [DocBigs-Lab/vault-repair-docker](https://github.com/DocBigs-Lab/vault-repair-docker) – a community project, not maintained here.
 
 ## Usage
 
@@ -200,6 +202,8 @@ ma dokładnie strukturę oryginału i może go zastąpić – np. jako bibliotek
 
 - Python 3.9 lub nowszy – https://www.python.org/downloads/ (w Windows zaznacz *Add python.exe to PATH*).
 - `numpy` (a dla metody windows pakiety `winrt-*`) instalują się same przy pierwszym uruchomieniu.
+- Bez Pythona na komputerze? DocBig przygotował obraz Dockera, który uruchamia metodę numpy na Linuksie (x86/arm64)
+  i macOS: [DocBigs-Lab/vault-repair-docker](https://github.com/DocBigs-Lab/vault-repair-docker) – projekt społeczności, nie utrzymywany tutaj.
 
 ## Użycie
 
